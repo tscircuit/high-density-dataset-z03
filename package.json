@@ -1,6 +1,10 @@
 {
   "name": "high-density-dataset-03",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tscircuit/high-density-dataset-z03"
+  },
   "main": "./dataset/index.ts",
   "author": "tscircuit",
   "license": "MIT",
